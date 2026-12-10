@@ -34,3 +34,5 @@ Screenshot: `exercise-02-network-devices.png`
 
 ## 7. Conclusion
 This exercise involved adding one Cisco 2960 switch and two desktop computers to the Cisco Packet Tracer workspace. These devices form the foundation of the enterprise network that will be configured in subsequent exercises.
+
+![Exercise 2 - Network Devices](../screenshots/exercise-02-network-devices.png)
